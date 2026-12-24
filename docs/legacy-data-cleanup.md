@@ -36,12 +36,15 @@ the history and its objects. No history is rewritten.
 
 ## Inspect or restore historical evidence
 
-Browse the [preserved data](https://github.com/frnkptrln/berlin-transit-friction/tree/legacy-v0/data).
-For local analysis, use a separate directory:
+The `legacy-v0` branch was deleted on 2026-11-17. Nothing was lost: the preserved
+commit is an ancestor of `main`, so every full clone contains it. The links and
+commands here therefore name the commit, not the branch.
+
+Browse the [preserved data](https://github.com/frnkptrln/berlin-transit-friction/tree/fce147726a8e148bb8fc5ab4f6d9a3925958fae9/data).
+For local analysis, use a separate directory (needs a full clone, not a shallow one):
 
 ```bash
-git fetch origin legacy-v0
-git worktree add --detach ../transit-friction-legacy origin/legacy-v0
+git worktree add --detach ../transit-friction-legacy fce147726a8e148bb8fc5ab4f6d9a3925958fae9
 ```
 
 Keep the original commit identifier with any postmortem. Do not treat these

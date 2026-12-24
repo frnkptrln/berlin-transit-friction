@@ -143,8 +143,8 @@ collected. The pipeline remains usable by hand as above.
 The previous mixed “friction” prototype was stopped on 10 July 2026. It counted
 repeated polls as new events, mixed source failures with transport conditions and
 lacked a valid denominator. Its counters, rankings and trends are not transit
-quality evidence. The exact historical state is preserved in
-[`legacy-v0`](https://github.com/frnkptrln/berlin-transit-friction/tree/legacy-v0).
+quality evidence. The exact historical state, called `legacy-v0`, is preserved at
+commit [`fce147726a8e`](https://github.com/frnkptrln/berlin-transit-friction/tree/fce147726a8e148bb8fc5ab4f6d9a3925958fae9).
 The pre-pause data directories have been removed from the active tree after all
 31,283 file blobs were verified against that historical state. The
 [cleanup record](docs/legacy-data-cleanup.md) records the commit, directory hashes

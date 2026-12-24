@@ -1,5 +1,9 @@
 # Friction Model
 
+> Historical document. It describes the withdrawn v0 prototype, not a current
+> metric; see [methodology.md](methodology.md) and
+> [legacy-assessment.md](legacy-assessment.md).
+
 A **friction event** is a public signal that the transport system deviates from expected, legible, or comfortable operation.
 
 ## Categories

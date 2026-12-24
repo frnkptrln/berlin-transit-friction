@@ -173,7 +173,7 @@ themselves rather than trusting file order.
 or `source_explicit_resolution`. There is no evidence value that lets a failure,
 a timeout, a parse error, an incomplete list, or a stale feed close an outage.
 This is the schema-level expression of the invariant already implemented in
-`accessibility/lifecycle.py` and it must survive every future source.
+`src/transit_friction/events/detect.py` and it must survive every future source.
 
 A snapshot is **complete** when the source's own update timestamp is present,
 its advertised count is present, and the number of distinct parsed entities
